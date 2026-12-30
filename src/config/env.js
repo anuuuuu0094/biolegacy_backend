@@ -69,7 +69,7 @@ const env = {
     process.env.ADMIN_PORTAL_SIGNING_KEY ||
     (nodeEnv === "production" ? "" : derivedDevelopmentSigningKey)
   ).trim(),
-  databaseUrl: process.env.DATABASE_URL || process.env.Db_URL,
+  databaseUrl: process.env.DATABASE_URL || process.env.DB_URL || process.env.Db_URL,
   dbConnectionTimeoutMs: Number(process.env.DB_CONNECTION_TIMEOUT_MS || 15000),
   dbQueryTimeoutMs: Number(process.env.DB_QUERY_TIMEOUT_MS || 30000),
   dbPoolMax: boundedInteger(
